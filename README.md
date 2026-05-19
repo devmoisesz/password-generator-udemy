@@ -2,7 +2,6 @@
 
 ---
 
-**Gerador de Senha**
+# Password Generator
 
-- FormGeraSenha
-- Geradores
+Aplicação simples que gera senhas aleatórias com opções de personalização, utilizando conceitos de **Webpack** e **ES6 Modules** para organização e empacotamento do código.
